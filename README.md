@@ -169,7 +169,7 @@ All backend APIs are aggregated and documented via Swagger:
 Backend & Full-Stack Developer | Lifelong Learner  
 
 - GitHub: [mhnuk2007](https://github.com/mhnuk2007)  
-- LinkedIn: [linkedin.com/in/mohan-lal-b79790126](https://www.linkedin.com/in/mhnuk2007/)
+- LinkedIn: [linkedin.com/in/mhnuk2007](https://www.linkedin.com/in/mhnuk2007/)
 
 ---
 
@@ -177,3 +177,7 @@ Backend & Full-Stack Developer | Lifelong Learner
 
 This project is licensed under the **MIT License**.
 
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/)
